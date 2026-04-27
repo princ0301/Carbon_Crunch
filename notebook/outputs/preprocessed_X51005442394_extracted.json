@@ -1,0 +1,39 @@
+{
+  "filename": "",
+  "overall_confidence": 0.2785,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "foun3\u00e9 : ;",
+    "confidence": 0.4928,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": ". , Tote Arnaut:",
+        "price": "$8.20"
+      },
+      {
+        "name": ". Won Totak",
+        "price": "$4.20"
+      }
+    ],
+    "confidence": 0.3985,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "8.2",
+    "confidence": 0.3428,
+    "flagged": true
+  }
+}

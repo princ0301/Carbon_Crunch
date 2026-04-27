@@ -1,0 +1,28 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6821,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "POPULAR Book",
+    "confidence": 0.7154,
+    "flagged": false
+  },
+  "date": {
+    "value": "31/08/20",
+    "confidence": 0.7654,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2662,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "200200839.22",
+    "confidence": 0.5654,
+    "flagged": true
+  }
+}

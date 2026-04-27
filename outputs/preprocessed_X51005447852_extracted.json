@@ -1,0 +1,34 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5813,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "99 SPEED HART S/8 (519537-X)",
+    "confidence": 0.648,
+    "flagged": true
+  },
+  "date": {
+    "value": "20-02-18",
+    "confidence": 0.648,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2192,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "9.9",
+    "confidence": 0.448,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

@@ -1,0 +1,49 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6891,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "SUPER SEVEN CASH & CARRY SON BHD",
+    "confidence": 0.7558,
+    "flagged": false
+  },
+  "date": {
+    "value": "12-02-2018",
+    "confidence": 0.7558,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "BAWANG BESAR [NDIA/CINA GUNT",
+        "price": "$8.50"
+      },
+      {
+        "name": "@AWAS CILE 1kG",
+        "price": "619.50"
+      },
+      {
+        "name": "RAGAS KART DAGING 1KG",
+        "price": "\u20ac17,20"
+      },
+      {
+        "name": "CILT BUH SKG KCK",
+        "price": "67.90"
+      },
+      {
+        "name": "IR (0x) 359.20 \\",
+        "price": "0.00"
+      }
+    ],
+    "confidence": 0.5902,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "653.56",
+    "confidence": 0.5558,
+    "flagged": true
+  }
+}

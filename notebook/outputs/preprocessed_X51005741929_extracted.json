@@ -1,0 +1,37 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7849,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": ": MyNydin Subang Bestari 2300",
+    "confidence": 0.8182,
+    "flagged": false
+  },
+  "date": {
+    "value": "15/01/2018",
+    "confidence": 0.8682,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "\u00a75565009036H8 1 * 5,50",
+        "price": "5,50"
+      },
+      {
+        "name": "Rounding Adjustment",
+        "price": "0.10"
+      }
+    ],
+    "confidence": 0.6914,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "100.0",
+    "confidence": 0.6682,
+    "flagged": true
+  }
+}

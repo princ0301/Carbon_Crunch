@@ -1,0 +1,38 @@
+{
+  "filename": "",
+  "overall_confidence": 0.4888,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "+O ESE - Ome EERAEY yee\u201d",
+    "confidence": 0.6832,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "ROUNDING \u2019",
+        "price": "0.00"
+      }
+    ],
+    "confidence": 0.5699,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "25.80",
+    "confidence": 0.7832,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "date_missing"
+  ],
+  "edge_case_passed": true
+}

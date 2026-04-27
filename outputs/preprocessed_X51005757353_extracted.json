@@ -1,0 +1,42 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8159,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "HR _",
+    "confidence": 0.7992,
+    "flagged": false
+  },
+  "date": {
+    "value": "24-03-18",
+    "confidence": 0.7992,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "1 X'",
+        "price": "6,50"
+      },
+      {
+        "name": "RH",
+        "price": "37.70"
+      },
+      {
+        "name": "RH",
+        "price": "0.70"
+      }
+    ],
+    "confidence": 0.6293,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "0.70",
+    "confidence": 0.8492,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

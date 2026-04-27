@@ -1,0 +1,39 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6486,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "~ : '",
+    "confidence": 0.5986,
+    "flagged": true
+  },
+  "date": {
+    "value": "02/01/2018",
+    "confidence": 0.6486,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "5x3 500s 1 4,20",
+        "price": "4,20"
+      },
+      {
+        "name": "CST Gots Induded tn Taint",
+        "price": "0.24"
+      }
+    ],
+    "confidence": 0.4937,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "4,20",
+    "confidence": 0.6986,
+    "flagged": true
+  }
+}

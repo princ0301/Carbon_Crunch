@@ -1,0 +1,43 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7731,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "Segi Cash & Carry Sdn. Bhd.(317041-\u00a5)",
+    "confidence": 0.8064,
+    "flagged": false
+  },
+  "date": {
+    "value": "12 Mar 2018",
+    "confidence": 0.8564,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Rounding:RM",
+        "price": "0.01"
+      },
+      {
+        "name": "Master xxxxxxxxxxxx0000s",
+        "price": "145.10"
+      },
+      {
+        "name": "Z 80.0% ; 123.90",
+        "price": "0.00"
+      }
+    ],
+    "confidence": 0.6808,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "195.09",
+    "confidence": 0.6564,
+    "flagged": true
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

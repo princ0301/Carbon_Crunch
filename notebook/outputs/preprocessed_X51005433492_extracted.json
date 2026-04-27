@@ -1,0 +1,35 @@
+{
+  "filename": "",
+  "overall_confidence": 0.2294,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "ia",
+    "confidence": 0.3441,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": ". \u201coF Tete nwt.",
+        "price": "$4.20"
+      }
+    ],
+    "confidence": 0.3997,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "64.2",
+    "confidence": 0.3441,
+    "flagged": true
+  }
+}

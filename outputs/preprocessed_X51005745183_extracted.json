@@ -1,0 +1,43 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7514,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": ". soe t |",
+    "confidence": 0.7847,
+    "flagged": false
+  },
+  "date": {
+    "value": "22/02/2018",
+    "confidence": 0.8347,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "TSR Bs66s0STiz08 TT a",
+        "price": "63.80"
+      },
+      {
+        "name": "Dy toh Discount:",
+        "price": "0.00"
+      },
+      {
+        "name": "Master Card",
+        "price": "63.80"
+      }
+    ],
+    "confidence": 0.6612,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "63.8",
+    "confidence": 0.6347,
+    "flagged": true
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

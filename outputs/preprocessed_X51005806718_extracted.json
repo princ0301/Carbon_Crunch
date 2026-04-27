@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8129,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "Tota",
+    "confidence": 0.8462,
+    "flagged": false
+  },
+  "date": {
+    "value": "89442249",
+    "confidence": 0.8962,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3185,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "40.8",
+    "confidence": 0.6962,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

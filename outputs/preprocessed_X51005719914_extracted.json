@@ -1,0 +1,34 @@
+{
+  "filename": "",
+  "overall_confidence": 0.4379,
+  "flagged_fields": [
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "MR;   D,I.Y:(KUCHAI ): SDN  BHD",
+    "confidence": 0.7569,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2628,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "13.5",
+    "confidence": 0.5569,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "date_missing",
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

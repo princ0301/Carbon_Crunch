@@ -1,0 +1,45 @@
+{
+  "filename": "",
+  "overall_confidence": 0.4923,
+  "flagged_fields": [
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "EEE TI",
+    "confidence": 0.7135,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "1 ICE LATTE",
+        "price": "9.58"
+      },
+      {
+        "name": "1 PEPSI",
+        "price": "9.35"
+      },
+      {
+        "name": "S=OST 465: 254.17",
+        "price": "15.25"
+      }
+    ],
+    "confidence": 0.5522,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "731.06",
+    "confidence": 0.7635,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "date_missing"
+  ],
+  "edge_case_passed": true
+}

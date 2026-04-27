@@ -1,0 +1,29 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6638,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "fartarg Alat  Restaurants Sdn Bhd",
+    "confidence": 0.6138,
+    "flagged": true
+  },
+  "date": {
+    "value": "02/03/2018",
+    "confidence": 0.6638,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2255,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "28.50",
+    "confidence": 0.7138,
+    "flagged": false
+  }
+}

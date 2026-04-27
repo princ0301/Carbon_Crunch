@@ -1,0 +1,31 @@
+{
+  "filename": "",
+  "overall_confidence": 0.9068,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "YONG CEN ENTERPRISE",
+    "confidence": 0.8901,
+    "flagged": false
+  },
+  "date": {
+    "value": "08/01/2018",
+    "confidence": 0.8901,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.316,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "61.99",
+    "confidence": 0.9401,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

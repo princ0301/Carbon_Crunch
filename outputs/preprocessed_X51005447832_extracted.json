@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7772,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "PETRODELI: ENIERPRISE |",
+    "confidence": 0.8439,
+    "flagged": false
+  },
+  "date": {
+    "value": "26/02/18",
+    "confidence": 0.8439,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2976,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "85.54",
+    "confidence": 0.6439,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

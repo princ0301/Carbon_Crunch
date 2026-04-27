@@ -1,0 +1,31 @@
+{
+  "filename": "",
+  "overall_confidence": 0.924,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "3 i8",
+    "confidence": 0.874,
+    "flagged": false
+  },
+  "date": {
+    "value": "11.42.00",
+    "confidence": 0.924,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3296,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "6.58",
+    "confidence": 0.974,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

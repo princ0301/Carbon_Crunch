@@ -1,0 +1,40 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7883,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "TS TOOLS HAROVARE & MACHINERY S12 TED",
+    "confidence": 0.7716,
+    "flagged": false
+  },
+  "date": {
+    "value": "21/03/2018",
+    "confidence": 0.7716,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "2017 + 1 7.00",
+        "price": "7.00"
+      },
+      {
+        "name": "a DISC",
+        "price": "0.00"
+      },
+      {
+        "name": "- ' GASH",
+        "price": "8.00"
+      }
+    ],
+    "confidence": 0.6044,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "7,00",
+    "confidence": 0.8216,
+    "flagged": false
+  }
+}

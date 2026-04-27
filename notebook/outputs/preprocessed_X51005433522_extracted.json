@@ -1,0 +1,35 @@
+{
+  "filename": "",
+  "overall_confidence": 0.1861,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "Oe",
+    "confidence": 0.2792,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Z . Non Tout",
+        "price": "$2.28"
+      }
+    ],
+    "confidence": 0.3413,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "2.28",
+    "confidence": 0.2792,
+    "flagged": true
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7565,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "MR.D.I.Y(H)SDM' BHD",
+    "confidence": 0.8232,
+    "flagged": false
+  },
+  "date": {
+    "value": "5/40/160",
+    "confidence": 0.8232,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "RM",
+        "price": "50,00"
+      },
+      {
+        "name": "RM",
+        "price": "34.10"
+      }
+    ],
+    "confidence": 0.6509,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "50.0",
+    "confidence": 0.6232,
+    "flagged": true
+  }
+}

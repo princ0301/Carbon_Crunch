@@ -1,0 +1,35 @@
+{
+  "filename": "",
+  "overall_confidence": 0.2522,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "Ay We: AlwrEY ae",
+    "confidence": 0.4533,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.1613,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "50.0",
+    "confidence": 0.3033,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "date_missing",
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

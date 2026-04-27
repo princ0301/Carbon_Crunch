@@ -1,0 +1,28 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8251,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "RESTORAN WAK SHENG",
+    "confidence": 0.8918,
+    "flagged": false
+  },
+  "date": {
+    "value": "19-03-2018",
+    "confidence": 0.8918,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3167,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "9.1",
+    "confidence": 0.6918,
+    "flagged": true
+  }
+}

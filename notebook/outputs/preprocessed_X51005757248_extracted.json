@@ -1,0 +1,30 @@
+{
+  "filename": "",
+  "overall_confidence": 0.3887,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "Si8030ll",
+    "confidence": 0.533,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.1932,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "42.48",
+    "confidence": 0.633,
+    "flagged": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "filename": "",
+  "overall_confidence": 0.9049,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "BIC",
+    "confidence": 0.8882,
+    "flagged": false
+  },
+  "date": {
+    "value": "08/03/18",
+    "confidence": 0.8882,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3153,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "81.00",
+    "confidence": 0.9382,
+    "flagged": false
+  }
+}

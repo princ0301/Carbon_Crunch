@@ -1,0 +1,27 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8343,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "RESTORAN WAN SHENG",
+    "confidence": 0.901,
+    "flagged": false
+  },
+  "date": {
+    "value": "14-03-2018",
+    "confidence": 0.901,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3204,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "2.3",
+    "confidence": 0.701,
+    "flagged": false
+  }
+}

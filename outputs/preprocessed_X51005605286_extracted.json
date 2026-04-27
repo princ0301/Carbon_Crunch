@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8994,
+  "flagged_fields": [],
+  "store_name": {
+    "value": "o\u20ac",
+    "confidence": 0.7494,
+    "flagged": false
+  },
+  "date": {
+    "value": "09/02/2018",
+    "confidence": 0.9494,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "SR @ 6% 5.57",
+        "price": "0.33"
+      }
+    ],
+    "confidence": 0.7645,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "5.90",
+    "confidence": 0.9994,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

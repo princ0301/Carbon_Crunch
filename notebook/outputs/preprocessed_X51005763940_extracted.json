@@ -1,0 +1,29 @@
+{
+  "filename": "",
+  "overall_confidence": 0.4809,
+  "flagged_fields": [
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "HatveyHqan",
+    "confidence": 0.7964,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2986,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "60.0",
+    "confidence": 0.6464,
+    "flagged": true
+  }
+}

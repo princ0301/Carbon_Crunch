@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8483,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "FuYI MINEJARKET",
+    "confidence": 0.7983,
+    "flagged": false
+  },
+  "date": {
+    "value": "25/01/2018",
+    "confidence": 0.8483,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "KOTAI",
+        "price": "8.49"
+      }
+    ],
+    "confidence": 0.6735,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "1.00",
+    "confidence": 0.8983,
+    "flagged": false
+  }
+}

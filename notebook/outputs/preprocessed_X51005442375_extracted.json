@@ -1,0 +1,39 @@
+{
+  "filename": "",
+  "overall_confidence": 0.2953,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": ". \u201c",
+    "confidence": 0.5179,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "5 Yo Ameoe",
+        "price": "14.54"
+      },
+      {
+        "name": "GGT @eK",
+        "price": "$0.48"
+      }
+    ],
+    "confidence": 0.4211,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "14.54",
+    "confidence": 0.3679,
+    "flagged": true
+  }
+}

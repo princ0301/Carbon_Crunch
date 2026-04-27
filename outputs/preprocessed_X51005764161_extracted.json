@@ -1,0 +1,47 @@
+{
+  "filename": "",
+  "overall_confidence": 0.3815,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": ". i . eo. +. \u201c4 a",
+    "confidence": 0.6472,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "CLL X RM",
+        "price": "8.97"
+      },
+      {
+        "name": ". CREDIT RM",
+        "price": "98.96"
+      },
+      {
+        "name": "s = $4 . 93.28",
+        "price": "5.63"
+      }
+    ],
+    "confidence": 0.5375,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "98.96",
+    "confidence": 0.4972,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "date_missing"
+  ],
+  "edge_case_passed": true
+}

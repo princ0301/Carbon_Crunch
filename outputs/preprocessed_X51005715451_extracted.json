@@ -1,0 +1,34 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8548,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "CCo. No. PELbawt.-wo",
+    "confidence": 0.8048,
+    "flagged": false
+  },
+  "date": {
+    "value": "08/02/18",
+    "confidence": 0.8548,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Rounding Adj",
+        "price": "0.01"
+      }
+    ],
+    "confidence": 0.6793,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "14.85",
+    "confidence": 0.9048,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

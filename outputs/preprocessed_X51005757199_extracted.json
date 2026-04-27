@@ -1,0 +1,33 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6309,
+  "flagged_fields": [
+    "store_name",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "3(80300}",
+    "confidence": 0.6642,
+    "flagged": true
+  },
+  "date": {
+    "value": "01/03/18",
+    "confidence": 0.7142,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2457,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "6.0",
+    "confidence": 0.5142,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

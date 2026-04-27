@@ -1,0 +1,44 @@
+{
+  "filename": "",
+  "overall_confidence": 0.682,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "EEE",
+    "confidence": 0.6653,
+    "flagged": true
+  },
+  "date": {
+    "value": "2018-00-29",
+    "confidence": 0.6653,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "i] redid Spare Rib > Full SR",
+        "price": "106.90"
+      },
+      {
+        "name": "1 Fruity Garden Salad 2\u00b0",
+        "price": "2.90"
+      },
+      {
+        "name": "2 W Asan 191/72 KR",
+        "price": "77.80"
+      }
+    ],
+    "confidence": 0.5088,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "93.10",
+    "confidence": 0.7153,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

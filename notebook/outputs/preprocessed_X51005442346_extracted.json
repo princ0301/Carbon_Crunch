@@ -1,0 +1,35 @@
+{
+  "filename": "",
+  "overall_confidence": 0.4315,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "Ao 4d .",
+    "confidence": 0.5973,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Rounding (RM) :",
+        "price": "0.00"
+      }
+    ],
+    "confidence": 0.4926,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "8.00",
+    "confidence": 0.6973,
+    "flagged": true
+  }
+}

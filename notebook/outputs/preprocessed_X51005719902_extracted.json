@@ -1,0 +1,28 @@
+{
+  "filename": "",
+  "overall_confidence": 0.742,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "KING'S CONFECTIONERY S/B '273500-U (KSB)",
+    "confidence": 0.8087,
+    "flagged": false
+  },
+  "date": {
+    "value": "11/03/18",
+    "confidence": 0.8087,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2835,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "25.15",
+    "confidence": 0.6087,
+    "flagged": true
+  }
+}

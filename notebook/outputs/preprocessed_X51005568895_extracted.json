@@ -1,0 +1,27 @@
+{
+  "filename": "",
+  "overall_confidence": 0.9584,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "VIVOPAC MARKETING SDN BHD (1070687-M)",
+    "confidence": 0.9417,
+    "flagged": false
+  },
+  "date": {
+    "value": "13/09/2017",
+    "confidence": 0.9417,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3367,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "52.45",
+    "confidence": 0.9917,
+    "flagged": false
+  }
+}

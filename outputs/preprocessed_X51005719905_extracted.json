@@ -1,0 +1,31 @@
+{
+  "filename": "",
+  "overall_confidence": 0.9152,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "SAINT HEART PASTRY",
+    "confidence": 0.8985,
+    "flagged": false
+  },
+  "date": {
+    "value": "10.56.00",
+    "confidence": 0.8985,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3194,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "7.74",
+    "confidence": 0.9485,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

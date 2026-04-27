@@ -1,0 +1,27 @@
+{
+  "filename": "",
+  "overall_confidence": 0.9228,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "SUSHI MENTAI",
+    "confidence": 0.9061,
+    "flagged": false
+  },
+  "date": {
+    "value": "31-03-2018",
+    "confidence": 0.9061,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3224,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "65,55",
+    "confidence": 0.9561,
+    "flagged": false
+  }
+}

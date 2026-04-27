@@ -1,0 +1,34 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8233,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "FQU@ODONE yt",
+    "confidence": 0.7733,
+    "flagged": false
+  },
+  "date": {
+    "value": "06/02/2018",
+    "confidence": 0.8233,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Rounding :",
+        "price": "6.90"
+      }
+    ],
+    "confidence": 0.651,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "2.30",
+    "confidence": 0.8733,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

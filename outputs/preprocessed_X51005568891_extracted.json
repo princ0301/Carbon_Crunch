@@ -1,0 +1,33 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5931,
+  "flagged_fields": [
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "KON HWA HARDWARE TRADING",
+    "confidence": 0.8646,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3058,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "201.32",
+    "confidence": 0.9146,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "date_missing",
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

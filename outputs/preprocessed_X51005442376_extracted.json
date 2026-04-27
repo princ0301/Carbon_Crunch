@@ -1,0 +1,43 @@
+{
+  "filename": "",
+  "overall_confidence": 0.2483,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "; Ao zi",
+    "confidence": 0.4474,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Za Mas 2010",
+        "price": "10.24"
+      },
+      {
+        "name": ": Wen Toone",
+        "price": "$7.00"
+      }
+    ],
+    "confidence": 0.3577,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "10.24",
+    "confidence": 0.2974,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "date_missing"
+  ],
+  "edge_case_passed": true
+}

@@ -1,0 +1,53 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5073,
+  "flagged_fields": [
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "hn osthiw",
+    "confidence": 0.7109,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Tose 1 10000 160.00",
+        "price": "160.00"
+      },
+      {
+        "name": "voret 1 1000 1000",
+        "price": "10.00"
+      },
+      {
+        "name": "70197 1 1000 1000",
+        "price": "10.00"
+      },
+      {
+        "name": "Tota! Sees;",
+        "price": "327.00"
+      },
+      {
+        "name": "Rounding :",
+        "price": "0.00"
+      }
+    ],
+    "confidence": 0.5948,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "0.00",
+    "confidence": 0.8109,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "date_missing"
+  ],
+  "edge_case_passed": true
+}

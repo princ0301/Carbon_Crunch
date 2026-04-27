@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8026,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "ENW Hardware Centre (M) Sdn. Bhd;",
+    "confidence": 0.8359,
+    "flagged": false
+  },
+  "date": {
+    "value": "10/03/2018",
+    "confidence": 0.8859,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3144,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "34.0",
+    "confidence": 0.6859,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

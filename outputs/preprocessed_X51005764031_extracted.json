@@ -1,0 +1,54 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8924,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "SUPER SEVEN CASH & CARRY ) 3HD",
+    "confidence": 0.8757,
+    "flagged": false
+  },
+  "date": {
+    "value": "01-62-2018",
+    "confidence": 0.8757,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "LADY CHOICE \u201ci. TARTAR SAUC",
+        "price": "635.50"
+      },
+      {
+        "name": "SAYUR RH1.00",
+        "price": "\u20ac1.00"
+      },
+      {
+        "name": "SAYUR RHT.00",
+        "price": "1.00"
+      },
+      {
+        "name": "KOBIS MERAH",
+        "price": "61.60"
+      },
+      {
+        "name": "SR (6%) 33.49",
+        "price": "2.01"
+      },
+      {
+        "name": "2R (0%) 6.60",
+        "price": "6.00"
+      }
+    ],
+    "confidence": 0.6981,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "2.10",
+    "confidence": 0.9257,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

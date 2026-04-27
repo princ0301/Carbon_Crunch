@@ -1,0 +1,45 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7185,
+  "flagged_fields": [
+    "store_name",
+    "items"
+  ],
+  "store_name": {
+    "value": "tan chay yee",
+    "confidence": 0.6685,
+    "flagged": true
+  },
+  "date": {
+    "value": "23-01-2019",
+    "confidence": 0.7185,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "az 1 20.00",
+        "price": "20.00"
+      },
+      {
+        "name": "ROUNDING ADUSTHENT :",
+        "price": "0.00"
+      },
+      {
+        "name": "CAS:",
+        "price": "20.00"
+      },
+      {
+        "name": "CHE: \u00a9",
+        "price": "0.00"
+      }
+    ],
+    "confidence": 0.5567,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "20.00",
+    "confidence": 0.7685,
+    "flagged": false
+  }
+}

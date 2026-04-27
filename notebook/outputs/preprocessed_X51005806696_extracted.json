@@ -1,0 +1,28 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5497,
+  "flagged_fields": [
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "IMAGE PRINTEC (M) SDN BHD _",
+    "confidence": 0.7995,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2798,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "7.65",
+    "confidence": 0.8495,
+    "flagged": false
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6159,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "SC",
+    "confidence": 0.4992,
+    "flagged": true
+  },
+  "date": {
+    "value": "72719072",
+    "confidence": 0.6492,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "ROUNDING \u2018",
+        "price": "0.02"
+      },
+      {
+        "name": "rota JAA",
+        "price": "88.10"
+      }
+    ],
+    "confidence": 0.4943,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "82.00",
+    "confidence": 0.6992,
+    "flagged": true
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

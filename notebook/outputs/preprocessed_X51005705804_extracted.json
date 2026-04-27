@@ -1,0 +1,28 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5823,
+  "flagged_fields": [
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "ASO ELECTRICAL TRADING SDN BHD .",
+    "confidence": 0.8484,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2994,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "93.40",
+    "confidence": 0.8984,
+    "flagged": false
+  }
+}

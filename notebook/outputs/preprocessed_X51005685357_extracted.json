@@ -1,0 +1,37 @@
+{
+  "filename": "",
+  "overall_confidence": 0.747,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "fl : '",
+    "confidence": 0.7803,
+    "flagged": false
+  },
+  "date": {
+    "value": "02/03/18",
+    "confidence": 0.8303,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "\u2018ROUNDING",
+        "price": "0.00"
+      },
+      {
+        "name": "FZRL \u20ac0. 00% 7,00",
+        "price": "0.00"
+      }
+    ],
+    "confidence": 0.6573,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "111.3",
+    "confidence": 0.6303,
+    "flagged": true
+  }
+}

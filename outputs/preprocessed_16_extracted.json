@@ -1,0 +1,36 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6045,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "_ 24 See beck of receipt for your chance .",
+    "confidence": 0.4545,
+    "flagged": true
+  },
+  "date": {
+    "value": "11/13/17",
+    "confidence": 0.6545,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "| \u201cTOT. =",
+        "price": "23.19"
+      }
+    ],
+    "confidence": 0.499,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "21.74",
+    "confidence": 0.7045,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

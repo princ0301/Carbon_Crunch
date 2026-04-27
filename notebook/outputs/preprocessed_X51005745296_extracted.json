@@ -1,0 +1,34 @@
+{
+  "filename": "",
+  "overall_confidence": 0.9044,
+  "flagged_fields": [],
+  "store_name": {
+    "value": "SUSHI MENTAI",
+    "confidence": 0.8877,
+    "flagged": false
+  },
+  "date": {
+    "value": "09-04-2018",
+    "confidence": 0.8877,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Sushi",
+        "price": "1.80"
+      },
+      {
+        "name": "Sushf",
+        "price": "2.80"
+      }
+    ],
+    "confidence": 0.7089,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "31.00",
+    "confidence": 0.9377,
+    "flagged": false
+  }
+}

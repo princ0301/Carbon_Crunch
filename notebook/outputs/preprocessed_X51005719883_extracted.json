@@ -1,0 +1,30 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6053,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "99. SPEED HART S/8 (519537-X)",
+    "confidence": 0.672,
+    "flagged": true
+  },
+  "date": {
+    "value": "17-02-18",
+    "confidence": 0.672,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2288,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "102.36",
+    "confidence": 0.472,
+    "flagged": true
+  }
+}

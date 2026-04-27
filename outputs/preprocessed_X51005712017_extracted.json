@@ -1,0 +1,31 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8041,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "Gerban) Alaf Restaurants Sdn Bhd",
+    "confidence": 0.7541,
+    "flagged": false
+  },
+  "date": {
+    "value": "18/03/2018",
+    "confidence": 0.8041,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2816,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "11.10",
+    "confidence": 0.8541,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

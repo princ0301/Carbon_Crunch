@@ -1,0 +1,43 @@
+{
+  "filename": "",
+  "overall_confidence": 0.2779,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "s Pope] :",
+    "confidence": 0.4918,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "7 a190- 1",
+        "price": "$1.10"
+      },
+      {
+        "name": ". 3 Wet Totet",
+        "price": "$4.20"
+      }
+    ],
+    "confidence": 0.3976,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "4.2",
+    "confidence": 0.3418,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "date_missing"
+  ],
+  "edge_case_passed": true
+}

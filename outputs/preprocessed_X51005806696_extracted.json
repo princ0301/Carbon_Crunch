@@ -1,0 +1,31 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8162,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "IMAGE PRINTEC (M) SDN BHD _",
+    "confidence": 0.7995,
+    "flagged": false
+  },
+  "date": {
+    "value": "41419722",
+    "confidence": 0.7995,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2798,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "7.65",
+    "confidence": 0.8495,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

@@ -1,0 +1,34 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5707,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "99 SPEED Mart S/b (519537-X)",
+    "confidence": 0.604,
+    "flagged": true
+  },
+  "date": {
+    "value": "10-03-18",
+    "confidence": 0.654,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2216,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "6.0",
+    "confidence": 0.454,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

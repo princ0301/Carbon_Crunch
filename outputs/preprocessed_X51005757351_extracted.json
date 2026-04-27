@@ -1,0 +1,34 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7798,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "'03054",
+    "confidence": 0.7298,
+    "flagged": false
+  },
+  "date": {
+    "value": "24-03-18",
+    "confidence": 0.7798,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "RM.",
+        "price": "0.84"
+      }
+    ],
+    "confidence": 0.6118,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "0.84",
+    "confidence": 0.8298,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

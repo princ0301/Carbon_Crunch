@@ -1,0 +1,36 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8433,
+  "flagged_fields": [],
+  "store_name": {
+    "value": "3 18",
+    "confidence": 0.8766,
+    "flagged": false
+  },
+  "date": {
+    "value": "20/01/2018",
+    "confidence": 0.9266,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Tx",
+        "price": "13.00"
+      },
+      {
+        "name": "6X",
+        "price": "1.00"
+      }
+    ],
+    "confidence": 0.7439,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "132.5",
+    "confidence": 0.7266,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

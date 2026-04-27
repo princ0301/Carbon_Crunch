@@ -1,0 +1,30 @@
+{
+  "filename": "",
+  "overall_confidence": 0.158,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "Be Walmart >\\< ' i !",
+    "confidence": 0.474,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.1696,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  }
+}

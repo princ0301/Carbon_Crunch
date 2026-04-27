@@ -1,0 +1,37 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5903,
+  "flagged_fields": [
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "POSTED_",
+    "confidence": 0.8605,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Tinxe:",
+        "price": "2337.00"
+      }
+    ],
+    "confidence": 0.6845,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "3.67",
+    "confidence": 0.9105,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "date_missing"
+  ],
+  "edge_case_passed": true
+}

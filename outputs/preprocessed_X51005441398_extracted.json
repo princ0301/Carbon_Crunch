@@ -1,0 +1,34 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8883,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "BREWERY TAP",
+    "confidence": 0.8716,
+    "flagged": false
+  },
+  "date": {
+    "value": "36/03/2018",
+    "confidence": 0.8716,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Rounding Adj",
+        "price": "0.01"
+      }
+    ],
+    "confidence": 0.6944,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "179,09",
+    "confidence": 0.9216,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

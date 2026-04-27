@@ -1,0 +1,28 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5643,
+  "flagged_fields": [
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "FUN N CHEER (MALURD)",
+    "confidence": 0.8215,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2886,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "28.11",
+    "confidence": 0.8715,
+    "flagged": false
+  }
+}

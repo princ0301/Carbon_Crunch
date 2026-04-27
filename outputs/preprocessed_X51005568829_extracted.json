@@ -1,0 +1,31 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8503,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "THAT DELICIOUS RESTAURANT",
+    "confidence": 0.8336,
+    "flagged": false
+  },
+  "date": {
+    "value": "20177331",
+    "confidence": 0.8336,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2934,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "92.80",
+    "confidence": 0.8836,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

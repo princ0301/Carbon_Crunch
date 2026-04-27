@@ -1,0 +1,46 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7259,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "GRAX LANE FHARMACY SIN PHD",
+    "confidence": 0.7092,
+    "flagged": false
+  },
+  "date": {
+    "value": "1/8/2018",
+    "confidence": 0.7092,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "I.0 X",
+        "price": "6,00"
+      },
+      {
+        "name": "2.0_X",
+        "price": "4.51"
+      },
+      {
+        "name": "3.0_X",
+        "price": "3.00"
+      },
+      {
+        "name": "4,00 X",
+        "price": "2.70"
+      }
+    ],
+    "confidence": 0.5483,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "34.80",
+    "confidence": 0.7592,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

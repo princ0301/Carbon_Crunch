@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7554,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "RESTORAN WAN SHEHG",
+    "confidence": 0.8221,
+    "flagged": false
+  },
+  "date": {
+    "value": "05-03-2018",
+    "confidence": 0.8221,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2888,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "6.0",
+    "confidence": 0.6221,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

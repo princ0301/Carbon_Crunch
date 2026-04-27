@@ -1,0 +1,44 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8842,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "KHE ELECTRICAL TRADING",
+    "confidence": 0.8675,
+    "flagged": false
+  },
+  "date": {
+    "value": "22/03/2018",
+    "confidence": 0.8675,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Discount :",
+        "price": "0.00"
+      },
+      {
+        "name": "Rounding :",
+        "price": "0.01"
+      },
+      {
+        "name": "Chango ;",
+        "price": "0.00"
+      },
+      {
+        "name": "SR 6 96.00",
+        "price": "6.76"
+      }
+    ],
+    "confidence": 0.6907,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "6.76",
+    "confidence": 0.9175,
+    "flagged": false
+  }
+}

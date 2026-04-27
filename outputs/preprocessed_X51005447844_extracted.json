@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7979,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "RESTAURANT",
+    "confidence": 0.8646,
+    "flagged": false
+  },
+  "date": {
+    "value": "23/2/2018",
+    "confidence": 0.8646,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3058,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "5.0",
+    "confidence": 0.6646,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

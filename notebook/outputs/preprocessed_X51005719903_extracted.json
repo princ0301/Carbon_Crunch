@@ -1,0 +1,27 @@
+{
+  "filename": "",
+  "overall_confidence": 0.9217,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "* Gerbang Alaf Restaurants Sdn Bhd |",
+    "confidence": 0.8717,
+    "flagged": false
+  },
+  "date": {
+    "value": "11/03/2018",
+    "confidence": 0.9217,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3287,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "8.50",
+    "confidence": 0.9717,
+    "flagged": false
+  }
+}

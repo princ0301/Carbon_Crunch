@@ -1,0 +1,30 @@
+{
+  "filename": "",
+  "overall_confidence": 0.4223,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "EVERGREEN LIGHT SDN BHD",
+    "confidence": 0.6084,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2034,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "56.01",
+    "confidence": 0.6584,
+    "flagged": true
+  }
+}

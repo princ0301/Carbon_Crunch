@@ -1,0 +1,34 @@
+{
+  "filename": "",
+  "overall_confidence": 0.4411,
+  "flagged_fields": [
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "3-1708032",
+    "confidence": 0.7366,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "PUP LESS 30X HAR 18",
+        "price": "2.37"
+      }
+    ],
+    "confidence": 0.6179,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "41.45",
+    "confidence": 0.5866,
+    "flagged": true
+  }
+}

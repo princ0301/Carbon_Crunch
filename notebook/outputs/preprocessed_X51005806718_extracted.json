@@ -1,0 +1,29 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5141,
+  "flagged_fields": [
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "Tota",
+    "confidence": 0.8462,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3185,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "40.8",
+    "confidence": 0.6962,
+    "flagged": true
+  }
+}

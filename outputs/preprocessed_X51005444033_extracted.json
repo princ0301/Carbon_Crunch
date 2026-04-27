@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8307,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "BICZ",
+    "confidence": 0.8974,
+    "flagged": false
+  },
+  "date": {
+    "value": "12/03/18",
+    "confidence": 0.8974,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.319,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "77.2",
+    "confidence": 0.6974,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

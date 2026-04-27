@@ -1,0 +1,37 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6114,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "Mydin",
+    "confidence": 0.6447,
+    "flagged": true
+  },
+  "date": {
+    "value": "4/02/2017",
+    "confidence": 0.6947,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Your . Tota): Savings",
+        "price": "8.00"
+      }
+    ],
+    "confidence": 0.5352,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "85.1",
+    "confidence": 0.4947,
+    "flagged": true
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

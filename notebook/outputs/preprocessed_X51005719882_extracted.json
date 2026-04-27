@@ -1,0 +1,28 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6482,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "89 SPEED HART S/B (519537-X)",
+    "confidence": 0.7149,
+    "flagged": false
+  },
+  "date": {
+    "value": "17-02-18",
+    "confidence": 0.7149,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.246,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "213.0",
+    "confidence": 0.5149,
+    "flagged": true
+  }
+}

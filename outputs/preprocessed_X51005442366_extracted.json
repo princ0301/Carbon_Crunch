@@ -1,0 +1,40 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6152,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "ee",
+    "confidence": 0.4652,
+    "flagged": true
+  },
+  "date": {
+    "value": "22-03-2018",
+    "confidence": 0.6652,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "1x TG Costed 1.90",
+        "price": "1.00"
+      },
+      {
+        "name": "Tondered",
+        "price": "22.60"
+      }
+    ],
+    "confidence": 0.5087,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "22.60",
+    "confidence": 0.7152,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

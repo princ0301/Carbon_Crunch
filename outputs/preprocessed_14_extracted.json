@@ -1,0 +1,36 @@
+{
+  "filename": "",
+  "overall_confidence": 0.1192,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "SPN B AS POR ok hiss | as ae\u201d Pm eee a",
+    "confidence": 0.3577,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.1231,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "date_missing",
+    "total_missing",
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

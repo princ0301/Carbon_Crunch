@@ -1,0 +1,30 @@
+{
+  "filename": "",
+  "overall_confidence": 0.2697,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "Do AGE Pata 28h) JALAN ARGSA, 8",
+    "confidence": 0.4796,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.1718,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "79.0",
+    "confidence": 0.3296,
+    "flagged": true
+  }
+}

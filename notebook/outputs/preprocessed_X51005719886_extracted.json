@@ -1,0 +1,27 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8534,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "SUNFISH",
+    "confidence": 0.8367,
+    "flagged": false
+  },
+  "date": {
+    "value": "05/01/2018",
+    "confidence": 0.8367,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2947,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "28,70",
+    "confidence": 0.8867,
+    "flagged": false
+  }
+}

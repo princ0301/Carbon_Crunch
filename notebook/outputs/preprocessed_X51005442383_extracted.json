@@ -1,0 +1,46 @@
+{
+  "filename": "",
+  "overall_confidence": 0.4103,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "ee",
+    "confidence": 0.4905,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "238 1 1000",
+        "price": "40.00"
+      },
+      {
+        "name": "piso :",
+        "price": "0.00"
+      },
+      {
+        "name": "BERVICE CHARGE :",
+        "price": "0.00"
+      },
+      {
+        "name": "ROUNDING :",
+        "price": "0.02"
+      }
+    ],
+    "confidence": 0.5315,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "0.00",
+    "confidence": 0.7405,
+    "flagged": false
+  }
+}

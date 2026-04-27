@@ -1,0 +1,28 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7028,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "IKANO HANDEL  SON BHD",
+    "confidence": 0.7695,
+    "flagged": false
+  },
+  "date": {
+    "value": "27/01/17",
+    "confidence": 0.7695,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2678,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "538.0",
+    "confidence": 0.5695,
+    "flagged": true
+  }
+}

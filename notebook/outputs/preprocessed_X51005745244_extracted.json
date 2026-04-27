@@ -1,0 +1,27 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8329,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "Sulway#42210-0 Phone 03-78870693",
+    "confidence": 0.8662,
+    "flagged": false
+  },
+  "date": {
+    "value": "14/02/2018",
+    "confidence": 0.9162,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3265,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "11.9",
+    "confidence": 0.7162,
+    "flagged": false
+  }
+}

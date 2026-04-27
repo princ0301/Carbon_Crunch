@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.9201,
+  "flagged_fields": [],
+  "store_name": {
+    "value": "- THREE STOOGES",
+    "confidence": 0.9034,
+    "flagged": false
+  },
+  "date": {
+    "value": "03/03/2018",
+    "confidence": 0.9034,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "SVC SERVICE CHARGE 10 150.00",
+        "price": "15.00"
+      }
+    ],
+    "confidence": 0.7231,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "169.00",
+    "confidence": 0.9534,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

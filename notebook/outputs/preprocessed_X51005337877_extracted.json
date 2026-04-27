@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8673,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "Tifko",
+    "confidence": 0.8173,
+    "flagged": false
+  },
+  "date": {
+    "value": "20/03/2018",
+    "confidence": 0.8673,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "UDON @",
+        "price": "24.00"
+      }
+    ],
+    "confidence": 0.6906,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "46.00",
+    "confidence": 0.9173,
+    "flagged": false
+  }
+}

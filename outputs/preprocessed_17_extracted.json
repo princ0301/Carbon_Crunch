@@ -1,0 +1,34 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5554,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": ". See back of receipt far wur chee",
+    "confidence": 0.5054,
+    "flagged": true
+  },
+  "date": {
+    "value": "14526203",
+    "confidence": 0.5554,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.1822,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "38.68",
+    "confidence": 0.6054,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

@@ -1,0 +1,50 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7893,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "S tan woon yann",
+    "confidence": 0.7393,
+    "flagged": false
+  },
+  "date": {
+    "value": "12-01-19",
+    "confidence": 0.7893,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "8970669 1X19.00",
+        "price": "19.00"
+      },
+      {
+        "name": "9066468 1X 8.02",
+        "price": "8.02"
+      },
+      {
+        "name": "9557031100238 1X 3.02",
+        "price": "3.02"
+      },
+      {
+        "name": "6935818950846 1X 3.88",
+        "price": "3.88"
+      },
+      {
+        "name": "ROUNDING ADJUSTHE, RK",
+        "price": "0.02"
+      }
+    ],
+    "confidence": 0.6204,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "99.92",
+    "confidence": 0.8393,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

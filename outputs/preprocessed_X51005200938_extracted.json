@@ -1,0 +1,34 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5335,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "frogs",
+    "confidence": 0.5668,
+    "flagged": true
+  },
+  "date": {
+    "value": "12007018",
+    "confidence": 0.6168,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2067,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "442.45",
+    "confidence": 0.4168,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

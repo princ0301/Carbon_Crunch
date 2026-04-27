@@ -1,0 +1,34 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8282,
+  "flagged_fields": [],
+  "store_name": {
+    "value": "Rak.",
+    "confidence": 0.8615,
+    "flagged": false
+  },
+  "date": {
+    "value": "06/03/2018",
+    "confidence": 0.9115,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "(RO%) ROAST PORK + 10 11.90",
+        "price": "11.90"
+      },
+      {
+        "name": "Discount :",
+        "price": "0.00"
+      }
+    ],
+    "confidence": 0.7304,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "54.6",
+    "confidence": 0.7115,
+    "flagged": false
+  }
+}

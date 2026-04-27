@@ -1,0 +1,30 @@
+{
+  "filename": "",
+  "overall_confidence": 0.2769,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "fee beck of \u2018 pees",
+    "confidence": 0.4904,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.1762,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "169.02",
+    "confidence": 0.3404,
+    "flagged": true
+  }
+}

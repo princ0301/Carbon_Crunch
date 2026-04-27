@@ -1,0 +1,45 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5339,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "., .SWC ENTERPRISE SDN BHD -",
+    "confidence": 0.6006,
+    "flagged": true
+  },
+  "date": {
+    "value": "20/09/2018",
+    "confidence": 0.6006,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Cty 6 Spac.Disc .",
+        "price": "0.00"
+      },
+      {
+        "name": "a Tota)",
+        "price": "$0.00"
+      },
+      {
+        "name": "$168) 28.30 * in",
+        "price": "1.70"
+      }
+    ],
+    "confidence": 0.4505,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "50.0",
+    "confidence": 0.4006,
+    "flagged": true
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

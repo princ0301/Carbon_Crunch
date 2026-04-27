@@ -1,0 +1,33 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6767,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "EVERGREEN LIGHT SDN BHD",
+    "confidence": 0.66,
+    "flagged": true
+  },
+  "date": {
+    "value": "80609719",
+    "confidence": 0.66,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.224,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "24.52",
+    "confidence": 0.71,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

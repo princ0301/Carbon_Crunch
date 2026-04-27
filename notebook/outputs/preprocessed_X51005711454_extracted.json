@@ -1,0 +1,27 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8381,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "PappaRich",
+    "confidence": 0.7881,
+    "flagged": false
+  },
+  "date": {
+    "value": "24 Mar\n18",
+    "confidence": 0.8381,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2952,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "62.55",
+    "confidence": 0.8881,
+    "flagged": false
+  }
+}

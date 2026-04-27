@@ -1,0 +1,31 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8382,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "FUN N CHEER (MALURD)",
+    "confidence": 0.8215,
+    "flagged": false
+  },
+  "date": {
+    "value": "62612536",
+    "confidence": 0.8215,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2886,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "28.11",
+    "confidence": 0.8715,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

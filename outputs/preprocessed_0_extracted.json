@@ -1,0 +1,34 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6135,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "WAL*MART\u2019",
+    "confidence": 0.6802,
+    "flagged": true
+  },
+  "date": {
+    "value": "08/20/10",
+    "confidence": 0.6802,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2321,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "104.56",
+    "confidence": 0.4802,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

@@ -1,0 +1,28 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5724,
+  "flagged_fields": [
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "THAT DELICIOUS RESTAURANT",
+    "confidence": 0.8336,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2934,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "92.80",
+    "confidence": 0.8836,
+    "flagged": false
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "filename": "",
+  "overall_confidence": 0.3374,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "PEAR WIRE JTW SLRS : ;",
+    "confidence": 0.6061,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "1 VEGETABLES .",
+        "price": "1.00"
+      },
+      {
+        "name": "TL:RM",
+        "price": "28.60"
+      },
+      {
+        "name": "ci",
+        "price": "0.07"
+      },
+      {
+        "name": "cis",
+        "price": "100.00"
+      }
+    ],
+    "confidence": 0.4555,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "100.0",
+    "confidence": 0.4061,
+    "flagged": true
+  }
+}

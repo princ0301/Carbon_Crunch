@@ -1,0 +1,33 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5615,
+  "flagged_fields": [
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "JUWITA WEDDINGS (366310-U)",
+    "confidence": 0.8172,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2869,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "4.10",
+    "confidence": 0.8672,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "date_missing",
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

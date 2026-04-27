@@ -1,0 +1,29 @@
+{
+  "filename": "",
+  "overall_confidence": 0.4661,
+  "flagged_fields": [
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "HONHWA HARDWARE TRADING",
+    "confidence": 0.7991,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2796,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "5.0",
+    "confidence": 0.5991,
+    "flagged": true
+  }
+}

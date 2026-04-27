@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8263,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "LIAN CHI PU TIAN VEGETARIAN",
+    "confidence": 0.893,
+    "flagged": false
+  },
+  "date": {
+    "value": "06/01/18",
+    "confidence": 0.893,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3172,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "53.55",
+    "confidence": 0.693,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

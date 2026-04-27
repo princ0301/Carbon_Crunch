@@ -1,0 +1,30 @@
+{
+  "filename": "",
+  "overall_confidence": 0.4094,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "AIK",
+    "confidence": 0.4761,
+    "flagged": true
+  },
+  "date": {
+    "value": "15/06/201",
+    "confidence": 0.4761,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.1504,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "20001.02",
+    "confidence": 0.2761,
+    "flagged": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7683,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "MYDIN",
+    "confidence": 0.7516,
+    "flagged": false
+  },
+  "date": {
+    "value": "10/08/2017",
+    "confidence": 0.7516,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2606,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "21.40",
+    "confidence": 0.8016,
+    "flagged": false
+  }
+}

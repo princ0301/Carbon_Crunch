@@ -1,0 +1,30 @@
+{
+  "filename": "",
+  "overall_confidence": 0.3289,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "Euardiax Lzahtraeex Razltv &n",
+    "confidence": 0.4434,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.1574,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "12.00",
+    "confidence": 0.5434,
+    "flagged": true
+  }
+}

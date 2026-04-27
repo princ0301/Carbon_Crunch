@@ -1,0 +1,33 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5689,
+  "flagged_fields": [
+    "store_name",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "G(m)Ds S{)i 0 ARE Nut RetuirtIable: (mivif You",
+    "confidence": 0.5022,
+    "flagged": true
+  },
+  "date": {
+    "value": "77343681",
+    "confidence": 0.7022,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2409,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "100.0",
+    "confidence": 0.5022,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

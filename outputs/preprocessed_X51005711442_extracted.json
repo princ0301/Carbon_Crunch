@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8279,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "RESTORAN WAN SHENG",
+    "confidence": 0.8946,
+    "flagged": false
+  },
+  "date": {
+    "value": "16-03-2018",
+    "confidence": 0.8946,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3178,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "9.6",
+    "confidence": 0.6946,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

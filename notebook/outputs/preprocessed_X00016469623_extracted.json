@@ -1,0 +1,55 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6178,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "ay, | 5",
+    "confidence": 0.5678,
+    "flagged": true
+  },
+  "date": {
+    "value": "18-11-18",
+    "confidence": 0.6178,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "9955916500126 1X\u00b04.62 0",
+        "price": "4.62"
+      },
+      {
+        "name": "079567600084 VK 11.23",
+        "price": "128.23"
+      },
+      {
+        "name": "9595651400385 1X 7.45",
+        "price": "7.45"
+      },
+      {
+        "name": "09822 1x 4.50",
+        "price": "4,50"
+      },
+      {
+        "name": "ROUMDING ADJUSTHEN RK",
+        "price": "0.01"
+      },
+      {
+        "name": "Cuasit RH",
+        "price": "20.10"
+      }
+    ],
+    "confidence": 0.466,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "30.91",
+    "confidence": 0.6678,
+    "flagged": true
+  }
+}

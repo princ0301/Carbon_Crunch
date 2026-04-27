@@ -1,0 +1,31 @@
+{
+  "filename": "",
+  "overall_confidence": 0.902,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "KEDAI BUKU NEW ACHEIVERS",
+    "confidence": 0.8853,
+    "flagged": false
+  },
+  "date": {
+    "value": "28/12/2017",
+    "confidence": 0.8853,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3141,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "40.00",
+    "confidence": 0.9353,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

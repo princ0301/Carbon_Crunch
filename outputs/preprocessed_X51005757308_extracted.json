@@ -1,0 +1,44 @@
+{
+  "filename": "",
+  "overall_confidence": 0.665,
+  "flagged_fields": [
+    "store_name",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "3l80204 {",
+    "confidence": 0.6983,
+    "flagged": true
+  },
+  "date": {
+    "value": "12-21-22",
+    "confidence": 0.7483,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "1X",
+        "price": "11.90"
+      },
+      {
+        "name": "X' `",
+        "price": "0.20"
+      },
+      {
+        "name": "RK",
+        "price": "28.50"
+      }
+    ],
+    "confidence": 0.5835,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "28.5",
+    "confidence": 0.5483,
+    "flagged": true
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

@@ -1,0 +1,28 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6867,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "CHOP YEW LiAN",
+    "confidence": 0.72,
+    "flagged": false
+  },
+  "date": {
+    "value": "23/03/17",
+    "confidence": 0.77,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.268,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "17.14",
+    "confidence": 0.57,
+    "flagged": true
+  }
+}

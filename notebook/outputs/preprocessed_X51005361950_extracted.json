@@ -1,0 +1,30 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5894,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "99 SPEED HarT",
+    "confidence": 0.6227,
+    "flagged": true
+  },
+  "date": {
+    "value": "24-01-18",
+    "confidence": 0.6727,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2291,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "5.0",
+    "confidence": 0.4727,
+    "flagged": true
+  }
+}

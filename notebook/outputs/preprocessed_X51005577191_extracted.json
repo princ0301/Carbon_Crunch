@@ -1,0 +1,44 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8739,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "FY EAGLE ENTERPRISE",
+    "confidence": 0.8572,
+    "flagged": false
+  },
+  "date": {
+    "value": "07/12/2017",
+    "confidence": 0.8572,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "13451 1 10.00",
+        "price": "10.00"
+      },
+      {
+        "name": "DISC",
+        "price": "0.00"
+      },
+      {
+        "name": "ROUNDING",
+        "price": "0.00"
+      },
+      {
+        "name": "GR 9.43 6",
+        "price": "0.57"
+      }
+    ],
+    "confidence": 0.6815,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "9.43",
+    "confidence": 0.9072,
+    "flagged": false
+  }
+}

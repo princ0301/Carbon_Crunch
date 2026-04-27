@@ -1,0 +1,31 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8086,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "MODERN",
+    "confidence": 0.7919,
+    "flagged": false
+  },
+  "date": {
+    "value": "04/12/2016",
+    "confidence": 0.7919,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2768,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "141,51",
+    "confidence": 0.8419,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

@@ -1,0 +1,35 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5216,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "Jaeore sy = - ,",
+    "confidence": 0.4716,
+    "flagged": true
+  },
+  "date": {
+    "value": "06-28-2014",
+    "confidence": 0.5216,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "cat cd REARROTS SHREDDED 10 OF",
+        "price": "1.29"
+      }
+    ],
+    "confidence": 0.3794,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "38.68",
+    "confidence": 0.5716,
+    "flagged": true
+  }
+}

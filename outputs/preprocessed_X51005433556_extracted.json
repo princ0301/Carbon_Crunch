@@ -1,0 +1,36 @@
+{
+  "filename": "",
+  "overall_confidence": 0.621,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "a",
+    "confidence": 0.471,
+    "flagged": true
+  },
+  "date": {
+    "value": "11/00/2018",
+    "confidence": 0.671,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Fe-vorzsa 0.00",
+        "price": "0.00"
+      }
+    ],
+    "confidence": 0.5139,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "49.70",
+    "confidence": 0.721,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

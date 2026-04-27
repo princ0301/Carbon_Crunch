@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7317,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "NYONYA",
+    "confidence": 0.7984,
+    "flagged": false
+  },
+  "date": {
+    "value": "18-03-2018",
+    "confidence": 0.7984,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2794,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "34.47",
+    "confidence": 0.5984,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

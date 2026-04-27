@@ -1,0 +1,27 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7979,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "WHOLE FOODS",
+    "confidence": 0.7812,
+    "flagged": false
+  },
+  "date": {
+    "value": "9/15/2020",
+    "confidence": 0.7812,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2725,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "828.28",
+    "confidence": 0.8312,
+    "flagged": false
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6578,
+  "flagged_fields": [
+    "store_name",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "'Anez",
+    "confidence": 0.6911,
+    "flagged": true
+  },
+  "date": {
+    "value": "18/01/2018",
+    "confidence": 0.7411,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2564,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "50.0",
+    "confidence": 0.5411,
+    "flagged": true
+  }
+}

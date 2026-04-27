@@ -1,0 +1,35 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5279,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "5",
+    "confidence": 0.4612,
+    "flagged": true
+  },
+  "date": {
+    "value": "09/01/2019",
+    "confidence": 0.6612,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Male 2 i880",
+        "price": "37.00"
+      }
+    ],
+    "confidence": 0.5051,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "101.0",
+    "confidence": 0.4612,
+    "flagged": true
+  }
+}

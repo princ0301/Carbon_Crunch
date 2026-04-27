@@ -1,0 +1,28 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7843,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "KIKU",
+    "confidence": 0.851,
+    "flagged": false
+  },
+  "date": {
+    "value": "17/1/2018",
+    "confidence": 0.851,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3004,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "12.9",
+    "confidence": 0.651,
+    "flagged": true
+  }
+}

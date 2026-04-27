@@ -1,0 +1,30 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5636,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "PETROX BKT' LANJAH S9",
+    "confidence": 0.6303,
+    "flagged": true
+  },
+  "date": {
+    "value": "01/02/2018",
+    "confidence": 0.6303,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2121,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "6.0",
+    "confidence": 0.4303,
+    "flagged": true
+  }
+}

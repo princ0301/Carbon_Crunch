@@ -1,0 +1,34 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5299,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "TEQ HENG\"",
+    "confidence": 0.5132,
+    "flagged": true
+  },
+  "date": {
+    "value": "15032010",
+    "confidence": 0.5132,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.1653,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "127,20",
+    "confidence": 0.5632,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

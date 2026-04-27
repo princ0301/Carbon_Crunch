@@ -1,0 +1,30 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5132,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "\u2018 PERO ENG SEOs pe yates cy PO ae 6 0 oe ot ol",
+    "confidence": 0.4465,
+    "flagged": true
+  },
+  "date": {
+    "value": "19-03-18",
+    "confidence": 0.6465,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2186,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "11.4",
+    "confidence": 0.4465,
+    "flagged": true
+  }
+}

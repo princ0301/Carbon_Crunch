@@ -1,0 +1,33 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7154,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "MR ,",
+    "confidence": 0.7821,
+    "flagged": false
+  },
+  "date": {
+    "value": "28-03-18",
+    "confidence": 0.7821,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "RH",
+        "price": "50,00"
+      }
+    ],
+    "confidence": 0.6139,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "50.0",
+    "confidence": 0.5821,
+    "flagged": true
+  }
+}

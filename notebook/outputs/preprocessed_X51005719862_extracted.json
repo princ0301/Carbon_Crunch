@@ -1,0 +1,30 @@
+{
+  "filename": "",
+  "overall_confidence": 0.2643,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "39. SPEED_HArT. S/8' (519537-X)",
+    "confidence": 0.4714,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.1686,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "10.0",
+    "confidence": 0.3214,
+    "flagged": true
+  }
+}

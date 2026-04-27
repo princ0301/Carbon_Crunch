@@ -1,0 +1,36 @@
+{
+  "filename": "",
+  "overall_confidence": 0.677,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "j .",
+    "confidence": 0.627,
+    "flagged": true
+  },
+  "date": {
+    "value": "25/12/2018",
+    "confidence": 0.677,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "1pc 9.00) 0.00",
+        "price": "9.00"
+      }
+    ],
+    "confidence": 0.5193,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "9.00",
+    "confidence": 0.727,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

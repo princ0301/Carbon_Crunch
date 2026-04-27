@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7631,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "HatveyHqan",
+    "confidence": 0.7964,
+    "flagged": false
+  },
+  "date": {
+    "value": "11.02.18",
+    "confidence": 0.8464,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2986,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "60.0",
+    "confidence": 0.6464,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

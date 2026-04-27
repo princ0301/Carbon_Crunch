@@ -1,0 +1,34 @@
+{
+  "filename": "",
+  "overall_confidence": 0.429,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "- aaa \u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014pp TS. . i i iI PT \u2014~_z\u2014",
+    "confidence": 0.3623,
+    "flagged": true
+  },
+  "date": {
+    "value": "13002018",
+    "confidence": 0.5623,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.1849,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "90.0",
+    "confidence": 0.3623,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

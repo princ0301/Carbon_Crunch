@@ -1,0 +1,35 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7013,
+  "flagged_fields": [
+    "store_name",
+    "items"
+  ],
+  "store_name": {
+    "value": "\u2014 \u2014\u2014\u2014\u2014_\u2014\u2014\u2014\u2014e",
+    "confidence": 0.6513,
+    "flagged": true
+  },
+  "date": {
+    "value": "12/02/2018",
+    "confidence": 0.7013,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "ROUNDING 72 \u00bb",
+        "price": "0.01"
+      }
+    ],
+    "confidence": 0.5412,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "144.08",
+    "confidence": 0.7513,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

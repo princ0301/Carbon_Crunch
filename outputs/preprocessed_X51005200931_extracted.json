@@ -1,0 +1,34 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5737,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "Aore2e",
+    "confidence": 0.5237,
+    "flagged": true
+  },
+  "date": {
+    "value": "16004098",
+    "confidence": 0.5737,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.1895,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "496.20",
+    "confidence": 0.6237,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

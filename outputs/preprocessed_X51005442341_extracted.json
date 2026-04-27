@@ -1,0 +1,45 @@
+{
+  "filename": "",
+  "overall_confidence": 0.4269,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "aestunur ite :",
+    "confidence": 0.4602,
+    "flagged": true
+  },
+  "date": {
+    "value": "09/02/2018",
+    "confidence": 0.5102,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "DLOS mt",
+        "price": "10.00"
+      },
+      {
+        "name": "C04 WH",
+        "price": "21.09"
+      },
+      {
+        "name": "RM",
+        "price": "170.00"
+      }
+    ],
+    "confidence": 0.3692,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "170.0",
+    "confidence": 0.3102,
+    "flagged": true
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

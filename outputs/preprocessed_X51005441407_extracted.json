@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8182,
+  "flagged_fields": [],
+  "store_name": {
+    "value": "Geoventure",
+    "confidence": 0.8515,
+    "flagged": false
+  },
+  "date": {
+    "value": "5/3/2018",
+    "confidence": 0.9015,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Rounding Adjustment : RM",
+        "price": "0.02"
+      }
+    ],
+    "confidence": 0.7214,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "0.02",
+    "confidence": 0.7015,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

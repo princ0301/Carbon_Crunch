@@ -1,0 +1,35 @@
+{
+  "filename": "",
+  "overall_confidence": 0.1572,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "TE;STOFE; (HALAYSIA)  SDN EHDD<919,x)",
+    "confidence": 0.3108,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.1043,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "55.82",
+    "confidence": 0.1608,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "date_missing",
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

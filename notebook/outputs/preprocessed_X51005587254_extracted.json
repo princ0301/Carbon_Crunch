@@ -1,0 +1,27 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7555,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "TRI SHAAS SDN BHD (728515-M)",
+    "confidence": 0.7388,
+    "flagged": false
+  },
+  "date": {
+    "value": "13/03/2017",
+    "confidence": 0.7388,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2555,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "5.00",
+    "confidence": 0.7888,
+    "flagged": false
+  }
+}

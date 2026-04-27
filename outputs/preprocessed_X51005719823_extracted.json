@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7266,
+  "flagged_fields": [
+    "store_name",
+    "items"
+  ],
+  "store_name": {
+    "value": "SiMPLIFIED TAX INVOICE",
+    "confidence": 0.6766,
+    "flagged": true
+  },
+  "date": {
+    "value": "29/01/2018",
+    "confidence": 0.7266,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2506,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "44,94",
+    "confidence": 0.7766,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

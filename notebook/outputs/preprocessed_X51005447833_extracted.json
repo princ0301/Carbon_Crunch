@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8504,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "~ SUN WONG KUT SDN BHO",
+    "confidence": 0.8337,
+    "flagged": false
+  },
+  "date": {
+    "value": "21/02/18",
+    "confidence": 0.8337,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "~ Relief CST C RH",
+        "price": "0.00"
+      }
+    ],
+    "confidence": 0.6603,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "88.17",
+    "confidence": 0.8837,
+    "flagged": false
+  }
+}

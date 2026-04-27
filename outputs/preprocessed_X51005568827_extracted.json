@@ -1,0 +1,31 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8451,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "Banh Mi Cafe",
+    "confidence": 0.7951,
+    "flagged": false
+  },
+  "date": {
+    "value": "29-10-2017",
+    "confidence": 0.8451,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.298,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "23.25",
+    "confidence": 0.8951,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

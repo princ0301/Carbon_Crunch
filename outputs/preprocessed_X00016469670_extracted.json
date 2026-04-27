@@ -1,0 +1,31 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7906,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "tan chay yee",
+    "confidence": 0.7406,
+    "flagged": false
+  },
+  "date": {
+    "value": "15/01/2089",
+    "confidence": 0.7906,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2762,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "193,00",
+    "confidence": 0.8406,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

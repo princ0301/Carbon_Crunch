@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7024,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "MR:' D,I:K:' SON : BHD",
+    "confidence": 0.7691,
+    "flagged": false
+  },
+  "date": {
+    "value": "28-12-17",
+    "confidence": 0.7691,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2676,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "10.0",
+    "confidence": 0.5691,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

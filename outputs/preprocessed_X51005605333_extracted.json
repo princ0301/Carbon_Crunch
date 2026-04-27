@@ -1,0 +1,38 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8699,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "POFULAR BODK.",
+    "confidence": 0.8532,
+    "flagged": false
+  },
+  "date": {
+    "value": "07/01/18",
+    "confidence": 0.8532,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Stat-Great Saving",
+        "price": "47.60"
+      },
+      {
+        "name": "Rounding Adj",
+        "price": "0.02"
+      }
+    ],
+    "confidence": 0.6779,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "31.45",
+    "confidence": 0.9032,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

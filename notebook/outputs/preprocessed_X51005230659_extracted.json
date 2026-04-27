@@ -1,0 +1,29 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6944,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "SWC ENTERPRISE SDN BHD",
+    "confidence": 0.6777,
+    "flagged": true
+  },
+  "date": {
+    "value": "08/01/2018",
+    "confidence": 0.6777,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2311,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "8.00",
+    "confidence": 0.7277,
+    "flagged": false
+  }
+}

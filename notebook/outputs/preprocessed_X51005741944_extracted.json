@@ -1,0 +1,27 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8713,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "TAX",
+    "confidence": 0.8546,
+    "flagged": false
+  },
+  "date": {
+    "value": "18-01-2018",
+    "confidence": 0.8546,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3018,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "41,95",
+    "confidence": 0.9046,
+    "flagged": false
+  }
+}

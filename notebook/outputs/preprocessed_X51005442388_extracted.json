@@ -1,0 +1,43 @@
+{
+  "filename": "",
+  "overall_confidence": 0.2597,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "i : Aasig . \u2018 \u2018",
+    "confidence": 0.4646,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Hat mt",
+        "price": "1.00"
+      },
+      {
+        "name": "ex)",
+        "price": "3.90"
+      },
+      {
+        "name": ". suI0l RM",
+        "price": "23.60"
+      }
+    ],
+    "confidence": 0.3731,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "225.9",
+    "confidence": 0.3146,
+    "flagged": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8136,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "- | , p)",
+    "confidence": 0.7636,
+    "flagged": false
+  },
+  "date": {
+    "value": "02/02/2018",
+    "confidence": 0.8136,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "DISC",
+        "price": "0.60"
+      },
+      {
+        "name": "ROUNDING",
+        "price": "0.00"
+      }
+    ],
+    "confidence": 0.6422,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "45.28",
+    "confidence": 0.8636,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

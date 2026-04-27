@@ -1,0 +1,36 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8632,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "Shell ISNI PETRO TRADING",
+    "confidence": 0.8132,
+    "flagged": false
+  },
+  "date": {
+    "value": "18/03/18",
+    "confidence": 0.8632,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Visa RH",
+        "price": "86.00"
+      },
+      {
+        "name": "6.00. CST ARN",
+        "price": "4.87"
+      }
+    ],
+    "confidence": 0.6869,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "86.00",
+    "confidence": 0.9132,
+    "flagged": false
+  }
+}

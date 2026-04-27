@@ -1,0 +1,30 @@
+{
+  "filename": "",
+  "overall_confidence": 0.3322,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "iS Sive us teecback @ survey vatnart.cos \u2014- pus",
+    "confidence": 0.2655,
+    "flagged": true
+  },
+  "date": {
+    "value": "10/18/20",
+    "confidence": 0.4655,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.1462,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "49.9",
+    "confidence": 0.2655,
+    "flagged": true
+  }
+}

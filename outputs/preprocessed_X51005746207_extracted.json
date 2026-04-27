@@ -1,0 +1,46 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8405,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "sen SEVEN CASH & CARRY SON BHD",
+    "confidence": 0.7905,
+    "flagged": false
+  },
+  "date": {
+    "value": "21-03-2018",
+    "confidence": 0.8405,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "\\ KIMBALL TOMATO PUREE 430G",
+        "price": "\u20ac3.80"
+      },
+      {
+        "name": "KIMBALL TOMATO PUREE 4306",
+        "price": "63.80"
+      },
+      {
+        "name": "URO MUSHROOM 425G",
+        "price": "62.80"
+      },
+      {
+        "name": "R (0k 4,99",
+        "price": "0.90"
+      }
+    ],
+    "confidence": 0.6665,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "18.30",
+    "confidence": 0.8905,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

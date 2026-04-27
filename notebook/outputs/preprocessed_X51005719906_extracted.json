@@ -1,0 +1,30 @@
+{
+  "filename": "",
+  "overall_confidence": 0.9461,
+  "flagged_fields": [],
+  "store_name": {
+    "value": "Zen and coffee 28 S/B",
+    "confidence": 0.8961,
+    "flagged": false
+  },
+  "date": {
+    "value": "25 Mar 2018",
+    "confidence": 0.9461,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "S @6% 99.85",
+        "price": "5.95"
+      }
+    ],
+    "confidence": 0.7615,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "105.00",
+    "confidence": 0.9961,
+    "flagged": false
+  }
+}

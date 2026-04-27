@@ -1,0 +1,31 @@
+{
+  "filename": "",
+  "overall_confidence": 0.9017,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "VIVOPAC MARKETING SDN BHD (1070687-M)",
+    "confidence": 0.885,
+    "flagged": false
+  },
+  "date": {
+    "value": "30/05/2017",
+    "confidence": 0.885,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.314,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "18.80",
+    "confidence": 0.935,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

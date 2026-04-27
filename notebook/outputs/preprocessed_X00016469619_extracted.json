@@ -1,0 +1,41 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7026,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "tan woon yann",
+    "confidence": 0.7359,
+    "flagged": false
+  },
+  "date": {
+    "value": "19/50/2058",
+    "confidence": 0.7859,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "ee9a9 1 10.00",
+        "price": "10.00"
+      },
+      {
+        "name": "ROUNDING ADT. s.cccseseee",
+        "price": "0,01"
+      },
+      {
+        "name": "CHANEE eossecccccscerwee RM",
+        "price": "10.00"
+      }
+    ],
+    "confidence": 0.6173,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "70.3",
+    "confidence": 0.5859,
+    "flagged": true
+  }
+}

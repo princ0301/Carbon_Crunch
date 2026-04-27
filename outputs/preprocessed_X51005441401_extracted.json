@@ -1,0 +1,51 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7222,
+  "flagged_fields": [
+    "store_name",
+    "items"
+  ],
+  "store_name": {
+    "value": "in",
+    "confidence": 0.5722,
+    "flagged": true
+  },
+  "date": {
+    "value": "12/09/2018",
+    "confidence": 0.7722,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "1 Hi GUINESS 12 GLASSES",
+        "price": "150.00"
+      },
+      {
+        "name": "1 Hi TIGER 12 GLASSES",
+        "price": "145.00"
+      },
+      {
+        "name": "SERVICE CHARGE 10%",
+        "price": "29.50"
+      },
+      {
+        "name": "ROUNDING ADJ",
+        "price": "0.02"
+      },
+      {
+        "name": "SR GSi fix",
+        "price": "324.50"
+      }
+    ],
+    "confidence": 0.605,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "235.00",
+    "confidence": 0.8222,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

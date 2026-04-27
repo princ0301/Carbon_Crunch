@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6819,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "3180303 C3494 45",
+    "confidence": 0.7486,
+    "flagged": false
+  },
+  "date": {
+    "value": "13000900",
+    "confidence": 0.7486,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2594,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "159.0",
+    "confidence": 0.5486,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

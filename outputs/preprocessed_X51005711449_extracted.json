@@ -1,0 +1,33 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5416,
+  "flagged_fields": [
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "RESTORAN WAN SHEWG",
+    "confidence": 0.9124,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.325,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "4.8",
+    "confidence": 0.7124,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "date_missing",
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

@@ -1,0 +1,36 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8311,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "Nandos",
+    "confidence": 0.7811,
+    "flagged": false
+  },
+  "date": {
+    "value": "28 Mar 18",
+    "confidence": 0.8311,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "1/4 Chictisd-T",
+        "price": "017.90"
+      },
+      {
+        "name": "1/4 Chic+Isd-T",
+        "price": "017,90"
+      }
+    ],
+    "confidence": 0.658,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "129.30",
+    "confidence": 0.8811,
+    "flagged": false
+  }
+}

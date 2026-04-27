@@ -1,0 +1,30 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8269,
+  "flagged_fields": [],
+  "store_name": {
+    "value": "| \u2014 fs",
+    "confidence": 0.8602,
+    "flagged": false
+  },
+  "date": {
+    "value": "11/02/18",
+    "confidence": 0.9102,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "T @ 6% 11.13",
+        "price": "0.67"
+      }
+    ],
+    "confidence": 0.7292,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "11.8",
+    "confidence": 0.7102,
+    "flagged": false
+  }
+}

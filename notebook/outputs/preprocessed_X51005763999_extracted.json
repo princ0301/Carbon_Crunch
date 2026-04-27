@@ -1,0 +1,41 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7387,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "oo onenneeteeneneee EL",
+    "confidence": 0.772,
+    "flagged": false
+  },
+  "date": {
+    "value": "06 Jan 2018",
+    "confidence": 0.822,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "VISA XXXXXXXXXXXN7 LLB?",
+        "price": "674.00"
+      },
+      {
+        "name": "Savings :Rt",
+        "price": "1,60"
+      },
+      {
+        "name": "Z 0.0% 425.27",
+        "price": "0.00"
+      }
+    ],
+    "confidence": 0.6498,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "674.08",
+    "confidence": 0.622,
+    "flagged": true
+  }
+}

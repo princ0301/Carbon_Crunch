@@ -1,0 +1,28 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6115,
+  "flagged_fields": [
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "MY HAPPY PHARMACY PLT",
+    "confidence": 0.8922,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3169,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "1.16",
+    "confidence": 0.9422,
+    "flagged": false
+  }
+}

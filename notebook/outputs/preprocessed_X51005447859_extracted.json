@@ -1,0 +1,27 @@
+{
+  "filename": "",
+  "overall_confidence": 0.9302,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "PASARAYA BORONG PINTAR",
+    "confidence": 0.9135,
+    "flagged": false
+  },
+  "date": {
+    "value": "14/02/2018",
+    "confidence": 0.9135,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3254,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "1.00",
+    "confidence": 0.9635,
+    "flagged": false
+  }
+}

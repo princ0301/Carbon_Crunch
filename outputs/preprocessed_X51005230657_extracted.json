@@ -1,0 +1,35 @@
+{
+  "filename": "",
+  "overall_confidence": 0.3035,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "CROSS CHANNEL tIETWORK SON BHD:",
+    "confidence": 0.5303,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.1921,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "1033.59",
+    "confidence": 0.3803,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "date_missing",
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

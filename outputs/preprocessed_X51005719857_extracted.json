@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7925,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "Salon Du Chocolat",
+    "confidence": 0.8258,
+    "flagged": false
+  },
+  "date": {
+    "value": "19-02-2018",
+    "confidence": 0.8758,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3103,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "23.79",
+    "confidence": 0.6758,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

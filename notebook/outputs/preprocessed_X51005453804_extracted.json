@@ -1,0 +1,34 @@
+{
+  "filename": "",
+  "overall_confidence": 0.4267,
+  "flagged_fields": [
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "3180303",
+    "confidence": 0.7151,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "FiCastel 187057-75 Tach & 2 SR",
+        "price": "12.00"
+      }
+    ],
+    "confidence": 0.5986,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "12.0",
+    "confidence": 0.5651,
+    "flagged": true
+  }
+}

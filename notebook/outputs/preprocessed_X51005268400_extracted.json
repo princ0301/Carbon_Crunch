@@ -1,0 +1,35 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5269,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "RESTORAN HASSANBISTRO",
+    "confidence": 0.5936,
+    "flagged": true
+  },
+  "date": {
+    "value": "12/28/2017",
+    "confidence": 0.5936,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "U:13/0 SEIIi  A.AH",
+        "price": "401,70"
+      }
+    ],
+    "confidence": 0.4442,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "401.7",
+    "confidence": 0.3936,
+    "flagged": true
+  }
+}

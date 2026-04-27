@@ -1,0 +1,40 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6565,
+  "flagged_fields": [
+    "store_name",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "- f .- . .",
+    "confidence": 0.6898,
+    "flagged": true
+  },
+  "date": {
+    "value": "01/02/2018",
+    "confidence": 0.7398,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Tetal ent Poyeble :",
+        "price": "7.00"
+      },
+      {
+        "name": "Paid Ameunt :",
+        "price": "7.00"
+      }
+    ],
+    "confidence": 0.5758,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "7.05",
+    "confidence": 0.5398,
+    "flagged": true
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

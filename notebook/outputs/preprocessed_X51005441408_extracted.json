@@ -1,0 +1,28 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7726,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "32 PUB & BISTRO own by CNU TRADING",
+    "confidence": 0.8059,
+    "flagged": false
+  },
+  "date": {
+    "value": "10-03-2018",
+    "confidence": 0.8559,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3024,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "190.0",
+    "confidence": 0.6559,
+    "flagged": true
+  }
+}

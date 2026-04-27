@@ -1,0 +1,30 @@
+{
+  "filename": "",
+  "overall_confidence": 0.9223,
+  "flagged_fields": [],
+  "store_name": {
+    "value": "i",
+    "confidence": 0.7835,
+    "flagged": false
+  },
+  "date": {
+    "value": "24-03-2018",
+    "confidence": 0.9835,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "PPF Pt 1,000 6",
+        "price": "6.00"
+      }
+    ],
+    "confidence": 0.7952,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "6.00",
+    "confidence": 1.0,
+    "flagged": false
+  }
+}

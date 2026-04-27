@@ -1,0 +1,34 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8508,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "Aso ELECTRICAL TRADING SDN BHD",
+    "confidence": 0.8008,
+    "flagged": false
+  },
+  "date": {
+    "value": "51221701",
+    "confidence": 0.8508,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Tlie:",
+        "price": "11337.00"
+      }
+    ],
+    "confidence": 0.6757,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "89.26",
+    "confidence": 0.9008,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

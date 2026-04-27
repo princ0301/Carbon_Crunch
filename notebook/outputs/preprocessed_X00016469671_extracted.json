@@ -1,0 +1,33 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7083,
+  "flagged_fields": [
+    "store_name",
+    "items"
+  ],
+  "store_name": {
+    "value": ".",
+    "confidence": 0.5583,
+    "flagged": true
+  },
+  "date": {
+    "value": "02/01/2019",
+    "confidence": 0.7583,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "qn00co 11 3 17000",
+        "price": "170.00"
+      }
+    ],
+    "confidence": 0.5925,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "0.00",
+    "confidence": 0.8083,
+    "flagged": false
+  }
+}

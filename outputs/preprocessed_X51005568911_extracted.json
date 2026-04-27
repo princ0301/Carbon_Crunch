@@ -1,0 +1,39 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7638,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "MR .",
+    "confidence": 0.8305,
+    "flagged": false
+  },
+  "date": {
+    "value": "08-03-17",
+    "confidence": 0.8305,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "1 X",
+        "price": "29,90"
+      },
+      {
+        "name": "RH",
+        "price": "2,20"
+      }
+    ],
+    "confidence": 0.6575,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "35.66",
+    "confidence": 0.6305,
+    "flagged": true
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

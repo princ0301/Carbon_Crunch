@@ -1,0 +1,39 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7356,
+  "flagged_fields": [
+    "store_name",
+    "items"
+  ],
+  "store_name": {
+    "value": "3ig03041",
+    "confidence": 0.6856,
+    "flagged": true
+  },
+  "date": {
+    "value": "18-03-18",
+    "confidence": 0.7356,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Rh",
+        "price": "6.60"
+      },
+      {
+        "name": "RH",
+        "price": "4.40"
+      }
+    ],
+    "confidence": 0.572,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "0.37",
+    "confidence": 0.7856,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

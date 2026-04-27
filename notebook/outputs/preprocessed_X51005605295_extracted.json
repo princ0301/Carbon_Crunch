@@ -1,0 +1,33 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6876,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "JECONSAVE Mag",
+    "confidence": 0.7209,
+    "flagged": false
+  },
+  "date": {
+    "value": "22/03/18",
+    "confidence": 0.7709,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "\u00a7 & 4.66 \u00a9",
+        "price": "0.29"
+      }
+    ],
+    "confidence": 0.6038,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "9.05",
+    "confidence": 0.5709,
+    "flagged": true
+  }
+}

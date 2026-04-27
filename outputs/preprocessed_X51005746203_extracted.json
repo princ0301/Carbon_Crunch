@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.699,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "ASLPER SEVEN CASH & cARBX SON BHO",
+    "confidence": 0.7323,
+    "flagged": false
+  },
+  "date": {
+    "value": "01-03-2018",
+    "confidence": 0.7823,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2729,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "643.37",
+    "confidence": 0.5823,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

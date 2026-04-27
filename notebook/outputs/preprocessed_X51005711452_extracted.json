@@ -1,0 +1,38 @@
+{
+  "filename": "",
+  "overall_confidence": 0.907,
+  "flagged_fields": [],
+  "store_name": {
+    "value": "'  Gerbang Alaf Restaurants Sdn Bhd",
+    "confidence": 0.857,
+    "flagged": false
+  },
+  "date": {
+    "value": "21/03/2018",
+    "confidence": 0.907,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "1 M McChicken",
+        "price": "9.50"
+      },
+      {
+        "name": "1 McChicken",
+        "price": "5.00"
+      },
+      {
+        "name": "1 SNuggets",
+        "price": "10.90"
+      }
+    ],
+    "confidence": 0.7263,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "25.40",
+    "confidence": 0.957,
+    "flagged": false
+  }
+}

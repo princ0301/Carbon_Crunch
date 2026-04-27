@@ -1,0 +1,35 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6099,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "NAdEJE PRESTIGE SDN BHD",
+    "confidence": 0.6432,
+    "flagged": true
+  },
+  "date": {
+    "value": "2018/02/22",
+    "confidence": 0.6932,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "RMI",
+        "price": "1.00"
+      }
+    ],
+    "confidence": 0.5339,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "2.21",
+    "confidence": 0.4932,
+    "flagged": true
+  }
+}

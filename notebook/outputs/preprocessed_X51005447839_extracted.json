@@ -1,0 +1,30 @@
+{
+  "filename": "",
+  "overall_confidence": 0.9244,
+  "flagged_fields": [],
+  "store_name": {
+    "value": "RESTAURANT",
+    "confidence": 0.9077,
+    "flagged": false
+  },
+  "date": {
+    "value": "9/3/2018",
+    "confidence": 0.9077,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "RM",
+        "price": "65.20"
+      }
+    ],
+    "confidence": 0.7269,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "65.20",
+    "confidence": 0.9577,
+    "flagged": false
+  }
+}

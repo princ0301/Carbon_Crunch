@@ -1,0 +1,28 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7217,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "LIGHTROOM_GALLERY",
+    "confidence": 0.7884,
+    "flagged": false
+  },
+  "date": {
+    "value": "20/11/2017",
+    "confidence": 0.7884,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2754,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "123.37",
+    "confidence": 0.5884,
+    "flagged": true
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5769,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "SAM",
+    "confidence": 0.6436,
+    "flagged": true
+  },
+  "date": {
+    "value": "29-12-2017",
+    "confidence": 0.6436,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "RH",
+        "price": "0.80"
+      },
+      {
+        "name": "RX'",
+        "price": "20.00"
+      }
+    ],
+    "confidence": 0.4892,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "20.17",
+    "confidence": 0.4436,
+    "flagged": true
+  }
+}

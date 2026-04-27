@@ -1,0 +1,31 @@
+{
+  "filename": "",
+  "overall_confidence": 0.9217,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "STAR GROCER SDN BHD (1171881-W)",
+    "confidence": 0.905,
+    "flagged": false
+  },
+  "date": {
+    "value": "25/03/18",
+    "confidence": 0.905,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.322,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "66,15",
+    "confidence": 0.955,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

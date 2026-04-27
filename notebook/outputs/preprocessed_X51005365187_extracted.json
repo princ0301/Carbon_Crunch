@@ -1,0 +1,42 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8952,
+  "flagged_fields": [],
+  "store_name": {
+    "value": "F&P PHARMACY",
+    "confidence": 0.8785,
+    "flagged": false
+  },
+  "date": {
+    "value": "02/03/2018",
+    "confidence": 0.8785,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Discount",
+        "price": "0.00"
+      },
+      {
+        "name": "Rouming .",
+        "price": "0.00"
+      },
+      {
+        "name": "SR 6 20 38",
+        "price": "1.22"
+      },
+      {
+        "name": "ZRL 0 10 30",
+        "price": "0.00"
+      }
+    ],
+    "confidence": 0.7006,
+    "flagged": false
+  },
+  "total_amount": {
+    "value": "30.68",
+    "confidence": 0.9285,
+    "flagged": false
+  }
+}

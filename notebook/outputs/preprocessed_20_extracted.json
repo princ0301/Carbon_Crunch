@@ -1,0 +1,78 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6625,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "Stored 1% (S17) 959-036",
+    "confidence": 0.6125,
+    "flagged": true
+  },
+  "date": {
+    "value": "8/17/22",
+    "confidence": 0.6625,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "dweoe Gaccea TOOTEZUSH 1 10",
+        "price": "1.01"
+      },
+      {
+        "name": "\u2018SP STICK ACTIVE CKO 1.82 1 10",
+        "price": "1,01"
+      },
+      {
+        "name": "\u2018D STICK ACTIVE (KO 1.82 1 10",
+        "price": "1,01"
+      },
+      {
+        "name": "STICK ACTIVE CKO 1.82 1 1.0",
+        "price": "1.01"
+      },
+      {
+        "name": "\u2018SD STICK ACTIVE (KO 1.82 1 te",
+        "price": "1.01"
+      },
+      {
+        "name": "\u2018SP STICK ACTIVE CKO 1.82 1 10",
+        "price": "1,01"
+      },
+      {
+        "name": "ude CHARCOAL TOOTHEZUSK 1 10",
+        "price": "1.01"
+      },
+      {
+        "name": "BABI8 CHARCOAL TOOTHEZUSK 1 10",
+        "price": "1.01"
+      },
+      {
+        "name": "BWBD0 CHARCOAL TOOTHEZUSK 1 10",
+        "price": "1.01"
+      },
+      {
+        "name": "BWBI0 CHARCOAL TOOTHEZUSK 1 10",
+        "price": "1,01"
+      },
+      {
+        "name": "W820 CHARCOAL TOOTHEZUSK 1 10",
+        "price": "1,01"
+      },
+      {
+        "name": "$800 CHARCOAL TOOTHEZUSH 1 1.0",
+        "price": "1.01"
+      }
+    ],
+    "confidence": 0.5062,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "24.08",
+    "confidence": 0.7125,
+    "flagged": false
+  }
+}

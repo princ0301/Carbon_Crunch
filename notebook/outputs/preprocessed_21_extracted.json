@@ -1,0 +1,35 @@
+{
+  "filename": "",
+  "overall_confidence": 0.186,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "Za",
+    "confidence": 0.279,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "1401 onset oo own ize? 272006",
+        "price": "19.99"
+      }
+    ],
+    "confidence": 0.3411,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "19.99",
+    "confidence": 0.279,
+    "flagged": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "filename": "",
+  "overall_confidence": 0.3163,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "- aaa \u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014pp TS. . i i iI PT \u2014~_z\u2014",
+    "confidence": 0.3494,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Teal Amoual",
+        "price": "98.20"
+      }
+    ],
+    "confidence": 0.4045,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "6.20",
+    "confidence": 0.5994,
+    "flagged": true
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "filename": "",
+  "overall_confidence": 0.4231,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "Noz06o .",
+    "confidence": 0.5847,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "1 SALMON 5180 SET '",
+        "price": "21.90"
+      },
+      {
+        "name": "4 CEDGREENTEA . +",
+        "price": "4.00"
+      },
+      {
+        "name": "GTOA",
+        "price": "3.27"
+      },
+      {
+        "name": "sa ot 66",
+        "price": "3.37"
+      }
+    ],
+    "confidence": 0.4812,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "49.60",
+    "confidence": 0.6847,
+    "flagged": true
+  }
+}

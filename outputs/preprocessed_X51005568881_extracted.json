@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7668,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "HON KWA HARDWARE TRADING",
+    "confidence": 0.8335,
+    "flagged": false
+  },
+  "date": {
+    "value": "10.20.37",
+    "confidence": 0.8335,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2934,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "10.4",
+    "confidence": 0.6335,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7475,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "N93 tcwont",
+    "confidence": 0.7808,
+    "flagged": false
+  },
+  "date": {
+    "value": "17.21.00",
+    "confidence": 0.8308,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2923,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "17.21",
+    "confidence": 0.6308,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

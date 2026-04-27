@@ -1,0 +1,34 @@
+{
+  "filename": "",
+  "overall_confidence": 0.5111,
+  "flagged_fields": [
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "Cash Sale",
+    "confidence": 0.8416,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3166,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "13.5",
+    "confidence": 0.6916,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "date_missing",
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

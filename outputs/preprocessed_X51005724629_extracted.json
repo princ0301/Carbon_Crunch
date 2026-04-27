@@ -1,0 +1,31 @@
+{
+  "filename": "",
+  "overall_confidence": 0.8684,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "Cele",
+    "confidence": 0.8184,
+    "flagged": false
+  },
+  "date": {
+    "value": "16.02.00",
+    "confidence": 0.8684,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3074,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "9.90",
+    "confidence": 0.9184,
+    "flagged": false
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

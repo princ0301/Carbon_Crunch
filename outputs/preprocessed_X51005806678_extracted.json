@@ -1,0 +1,32 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6982,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "KAISON : FURNISHING SOM BHD",
+    "confidence": 0.7649,
+    "flagged": false
+  },
+  "date": {
+    "value": "79-01-18",
+    "confidence": 0.7649,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.266,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "443.71",
+    "confidence": 0.5649,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "items_missing"
+  ],
+  "edge_case_passed": true
+}

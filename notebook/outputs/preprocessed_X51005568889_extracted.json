@@ -1,0 +1,29 @@
+{
+  "filename": "",
+  "overall_confidence": 0.4905,
+  "flagged_fields": [
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "KON KWA KARDWARE TRADING",
+    "confidence": 0.8357,
+    "flagged": false
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2943,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "9335.48",
+    "confidence": 0.6357,
+    "flagged": true
+  }
+}

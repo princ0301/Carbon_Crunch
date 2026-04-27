@@ -1,0 +1,27 @@
+{
+  "filename": "",
+  "overall_confidence": 0.9579,
+  "flagged_fields": [
+    "items"
+  ],
+  "store_name": {
+    "value": "POTTERS GARDEN SDN BHD",
+    "confidence": 0.9412,
+    "flagged": false
+  },
+  "date": {
+    "value": "04/01/2018",
+    "confidence": 0.9412,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.3365,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "39.80",
+    "confidence": 0.9912,
+    "flagged": false
+  }
+}

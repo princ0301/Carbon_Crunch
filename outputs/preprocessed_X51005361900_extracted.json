@@ -1,0 +1,48 @@
+{
+  "filename": "",
+  "overall_confidence": 0.6891,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "items"
+  ],
+  "store_name": {
+    "value": "\u2018 * * a 7 ames",
+    "confidence": 0.6391,
+    "flagged": true
+  },
+  "date": {
+    "value": "23/01/2018",
+    "confidence": 0.6891,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Tote) Qry. : \u2019P>)",
+        "price": "18.08"
+      },
+      {
+        "name": "SUB-TOT: 9 A",
+        "price": "10.08"
+      },
+      {
+        "name": "CASIL 3",
+        "price": "18.00"
+      },
+      {
+        "name": "6R 600 10.96",
+        "price": "1.02"
+      }
+    ],
+    "confidence": 0.5302,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "16.98",
+    "confidence": 0.7391,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

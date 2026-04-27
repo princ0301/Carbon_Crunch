@@ -1,0 +1,35 @@
+{
+  "filename": "",
+  "overall_confidence": 0.7415,
+  "flagged_fields": [
+    "store_name",
+    "items"
+  ],
+  "store_name": {
+    "value": "#000002 BAIFU (M) Sdn 'Bhd",
+    "confidence": 0.6915,
+    "flagged": true
+  },
+  "date": {
+    "value": "20/03/2048",
+    "confidence": 0.7415,
+    "flagged": false
+  },
+  "items": {
+    "value": [
+      {
+        "name": "RH",
+        "price": "35,40"
+      }
+    ],
+    "confidence": 0.5774,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "35,40",
+    "confidence": 0.7915,
+    "flagged": false
+  },
+  "edge_case_warnings": [],
+  "edge_case_passed": true
+}

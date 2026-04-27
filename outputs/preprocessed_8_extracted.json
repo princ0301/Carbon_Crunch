@@ -1,0 +1,39 @@
+{
+  "filename": "",
+  "overall_confidence": 0.3995,
+  "flagged_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "Thornton #629 ;",
+    "confidence": 0.5492,
+    "flagged": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "flagged": true
+  },
+  "items": {
+    "value": [
+      {
+        "name": "Kf A 8.0L TAC \u201d",
+        "price": "0.88"
+      }
+    ],
+    "confidence": 0.4493,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "5.61",
+    "confidence": 0.6492,
+    "flagged": true
+  },
+  "edge_case_warnings": [
+    "date_missing"
+  ],
+  "edge_case_passed": true
+}

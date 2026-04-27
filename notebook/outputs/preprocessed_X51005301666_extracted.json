@@ -1,0 +1,28 @@
+{
+  "filename": "",
+  "overall_confidence": 0.74,
+  "flagged_fields": [
+    "total_amount",
+    "items"
+  ],
+  "store_name": {
+    "value": "LIGHTROOM_ GALLERY' SDN",
+    "confidence": 0.8067,
+    "flagged": false
+  },
+  "date": {
+    "value": "20/11/2017",
+    "confidence": 0.8067,
+    "flagged": false
+  },
+  "items": {
+    "value": [],
+    "confidence": 0.2827,
+    "flagged": true
+  },
+  "total_amount": {
+    "value": "123.37",
+    "confidence": 0.6067,
+    "flagged": true
+  }
+}
